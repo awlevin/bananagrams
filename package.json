@@ -1,0 +1,7 @@
+{
+  "name": "bananagrams",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": { "wordlist-english": "1.2.1" }
+}
